@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel • Wash N Dash</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./admin.css" />
+  <script src="./site-settings.js" defer></script>
+  <script src="./admin.js" defer></script>
+</head>
+<body>
+
+  <main class="admin-shell">
+
+    <header class="admin-topbar">
+      <div>
+        <h1>لوحة تحكم الأدمن</h1>
+        <p>عدّل النصوص والخدمات واللوجو والحجوزات من هنا.</p>
+      </div>
+
+      <div class="admin-actions-top">
+        <a class="btn btn-secondary" href="./index.html" target="_blank">فتح الموقع</a>
+        <button type="button" id="logoutBtn" class="btn btn-ghost">تسجيل خروج</button>
+      </div>
+    </header>
+
+    <section id="loginView" class="panel-card login-card">
+      <h2>دخول الأدمن</h2>
+      <p>اكتب كلمة السر للدخول إلى لوحة التحكم.</p>
+
+      <form id="loginForm" class="login-form">
+        <label for="adminPassword">كلمة السر</label>
+        <input type="password" id="adminPassword" placeholder="1234" required />
+        <button type="submit" class="btn btn-primary">دخول</button>
+      </form>
+
+      <small>كلمة السر الافتراضية: <strong>1234</strong></small>
+    </section>
+
+    <section id="dashboardView" class="dashboard hidden">
+
+      <form id="settingsForm" class="settings-grid">
+
+        <article class="panel-card">
+          <h3>الإعدادات العامة</h3>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="siteTitleInput">عنوان الصفحة</label>
+              <input id="siteTitleInput" type="text" />
+            </div>
+
+            <div class="field">
+              <label for="brandMarkTextInput">اختصار اللوجو</label>
+              <input id="brandMarkTextInput" type="text" />
+            </div>
+
+            <div class="field">
+              <label for="brandNameInput">اسم الموقع</label>
+              <input id="brandNameInput" type="text" />
+            </div>
+
+            <div class="field">
+              <label for="brandSubtitleInput">الوصف الصغير</label>
+              <input id="brandSubtitleInput" type="text" />
+            </div>
+
+            <div class="field full">
+              <label for="heroEyebrowInput">سطر الهيرو الصغير</label>
+              <input id="heroEyebrowInput" type="text" />
+            </div>
+
+            <div class="field full">
+              <label for="heroTitleInput">عنوان الهيرو</label>
+              <input id="heroTitleInput" type="text" />
+            </div>
+
+            <div class="field full">
+              <label for="heroDescriptionInput">وصف الهيرو</label>
+              <textarea id="heroDescriptionInput" rows="4"></textarea>
+            </div>
+
+            <div class="field">
+              <label for="heroPrimaryButtonInput">زرار أساسي</label>
+              <input id="heroPrimaryButtonInput" type="text" />
+            </div>
+
+            <div class="field">
+              <label for="heroSecondaryButtonInput">زرار ثانوي</label>
+              <input id="heroSecondaryButtonInput" type="text" />
+            </div>
+
+            <div class="field">
+              <label for="whatsappNumberInput">رقم الواتساب</label>
+              <input id="whatsappNumberInput" type="text" placeholder="201093097014" />
+            </div>
+
+            <div class="field">
+              <label for="logoUrlInput">رابط اللوجو</label>
+              <input id="logoUrlInput" type="text" placeholder="./logo.png" />
+            </div>
+
+            <div class="field full">
+              <label for="watermarkUrlInput">رابط صورة الباك جراوند</label>
+              <input id="watermarkUrlInput" type="text" placeholder="./logo.png" />
+            </div>
+
+            <div class="field">
+              <label for="workingHoursTitleInput">عنوان ساعات العمل</label>
+              <input id="workingHoursTitleInput" type="text" />
+            </div>
+
+            <div class="field">
+              <label for="workingHoursTextInput">نص ساعات العمل</label>
+              <input id="workingHoursTextInput" type="text" />
+            </div>
+
+            <div class="field full">
+              <label for="workingHoursDescInput">وصف ساعات العمل</label>
+              <input id="workingHoursDescInput" type="text" />
+            </div>
+
+            <div class="field">
+              <label for="addressTitleInput">عنوان بطاقة العنوان</label>
+              <input id="addressTitleInput" type="text" />
+            </div>
+
+            <div class="field">
+              <label for="addressTextInput">نص العنوان</label>
+              <input id="addressTextInput" type="text" />
+            </div>
+
+            <div class="field">
+              <label for="footerLeftInput">نص الفوتر 1</label>
+              <input id="footerLeftInput" type="text" />
+            </div>
+
+            <div class="field">
+              <label for="footerRightInput">نص الفوتر 2</label>
+              <input id="footerRightInput" type="text" />
+            </div>
+          </div>
+        </article>
+
+        <article class="panel-card">
+          <h3>الخدمات</h3>
+          <p class="panel-note">عدّل 5 خدمات، وهتظهر في الصفحة الرئيسية وفي فورم الحجز.</p>
+
+          <div class="service-editor">
+            <div class="service-box">
+              <h4>الخدمة 1</h4>
+              <label for="service1Icon">الأيقونة</label>
+              <input id="service1Icon" type="text" />
+              <label for="service1Title">العنوان</label>
+              <input id="service1Title" type="text" />
+              <label for="service1Description">الوصف</label>
+              <textarea id="service1Description" rows="3"></textarea>
+            </div>
+
+            <div class="service-box">
+              <h4>الخدمة 2</h4>
+              <label for="service2Icon">الأيقونة</label>
+              <input id="service2Icon" type="text" />
+              <label for="service2Title">العنوان</label>
+              <input id="service2Title" type="text" />
+              <label for="service2Description">الوصف</label>
+              <textarea id="service2Description" rows="3"></textarea>
+            </div>
+
+            <div class="service-box">
+              <h4>الخدمة 3</h4>
+              <label for="service3Icon">الأيقونة</label>
+              <input id="service3Icon" type="text" />
+              <label for="service3Title">العنوان</label>
+              <input id="service3Title" type="text" />
+              <label for="service3Description">الوصف</label>
+              <textarea id="service3Description" rows="3"></textarea>
+            </div>
+
+            <div class="service-box">
+              <h4>الخدمة 4</h4>
+              <label for="service4Icon">الأيقونة</label>
+              <input id="service4Icon" type="text" />
+              <label for="service4Title">العنوان</label>
+              <input id="service4Title" type="text" />
+              <label for="service4Description">الوصف</label>
+              <textarea id="service4Description" rows="3"></textarea>
+            </div>
+
+            <div class="service-box">
+              <h4>الخدمة 5</h4>
+              <label for="service5Icon">الأيقونة</label>
+              <input id="service5Icon" type="text" />
+              <label for="service5Title">العنوان</label>
+              <input id="service5Title" type="text" />
+              <label for="service5Description">الوصف</label>
+              <textarea id="service5Description" rows="3"></textarea>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel-card full-card">
+          <div class="card-head">
+            <h3>الحجوزات</h3>
+            <button type="button" id="clearBookingsBtn" class="btn btn-danger">مسح كل الحجوزات</button>
+          </div>
+
+          <div id="bookingsList" class="bookings-list"></div>
+        </article>
+
+        <article class="panel-card full-card">
+          <div class="card-head">
+            <h3>حفظ التعديلات</h3>
+            <div class="btn-group">
+              <button type="submit" class="btn btn-primary">حفظ</button>
+              <button type="button" id="resetSettingsBtn" class="btn btn-secondary">استرجاع الافتراضي</button>
+            </div>
+          </div>
+
+          <p id="statusText" class="status-text">جاهز للتعديل.</p>
+        </article>
+
+      </form>
+    </section>
+  </main>
+</body>
+</html>

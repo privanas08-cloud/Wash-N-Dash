@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wash N Dash</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css" />
+
+  <script src="./site-settings.js" defer></script>
+  <script src="./cars-data.js" defer></script>
+  <script src="./script.js" defer></script>
+</head>
+<body>
+
+  <div id="siteWatermark" class="site-watermark" aria-hidden="true"></div>
+  <div class="bg-glow"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#home" class="brand">
+        <div class="brand-mark" id="brandMark">WND</div>
+        <div class="brand-text">
+          <strong id="brandName">Wash N Dash</strong>
+          <span id="brandSubtitle">Car Wash • Detailing • Booking</span>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="#home">الرئيسية</a>
+        <a href="#services">الخدمات</a>
+        <a href="#booking">الحجز</a>
+        <a href="#contact">التواصل</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section hero" id="home">
+      <div class="container hero-grid">
+
+        <div class="hero-card glass-card">
+          <span class="eyebrow" id="heroEyebrow">حجز سريع • تواصل مباشر • مواعيد دقيقة</span>
+          <h1 id="heroTitle">Wash N Dash</h1>
+          <p class="lead" id="heroDescription">
+            موقع حجز شيك ومرتب لغسلة العربية، يسهّل عليك اختيار الخدمة، الماركة، الموديل، واليوم والوقت المناسب.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="heroPrimaryBtn" href="#booking">احجز دلوقتي</a>
+            <a class="btn btn-secondary" id="heroSecondaryBtn" href="#services">شوف الخدمات</a>
+          </div>
+
+          <div class="feature-grid">
+            <article class="mini-card glass-card">
+              <div class="mini-ico">🧼</div>
+              <h3>حجز بالساعة</h3>
+              <p>حدد اليوم والوقت بدقة.</p>
+            </article>
+
+            <article class="mini-card glass-card">
+              <div class="mini-ico">🚗</div>
+              <h3>منع تضارب</h3>
+              <p>أي وقت محجوز يظهر غير متاح.</p>
+            </article>
+
+            <article class="mini-card glass-card">
+              <div class="mini-ico">⚡</div>
+              <h3>واتساب مباشر</h3>
+              <p>يرسل رسالة جاهزة على واتساب.</p>
+            </article>
+
+            <article class="mini-card glass-card">
+              <div class="mini-ico">💎</div>
+              <h3>جودة عالية</h3>
+              <p>خدمة محترفة وشكل مميز.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-visual glass-card">
+          <div class="watermark" id="heroWatermark">WASH N DASH</div>
+          <div class="hero-logo">⚡</div>
+          <h2>عناية ترقي بتفاصيل سيارتك</h2>
+          <p>
+            اختار الخدمة المناسبة، والماركة، والموديل، والوقت.  
+            وكل شيء يتجهز بشكل واضح وسهل.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head right">
+          <span class="eyebrow">خدماتنا</span>
+          <h2>كل أنواع الغسيل اللي طلبتها</h2>
+          <p>نفس الستايل الداكن مع لمسة تركواز وزرقاء، وكروت Glass UI.</p>
+        </div>
+
+        <div id="servicesGrid" class="services-grid"></div>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="booking">
+      <div class="container">
+        <div class="section-head right">
+          <span class="eyebrow">الحجز</span>
+          <h2>احجز يومك وساعتك</h2>
+          <p>المواعيد المتاحة تظهر بالأخضر، وغير المتاحة بالأحمر.</p>
+        </div>
+
+        <div class="booking-grid">
+
+          <aside class="availability-panel glass-card">
+            <div class="panel-head">
+              <h3>المواعيد</h3>
+              <p id="selectedDateLabel">اليوم: --</p>
+            </div>
+
+            <div class="working-hours">
+              <span class="pill" id="workingHoursTitle">مواعيد العمل</span>
+              <strong id="workingHoursText">من 12 ظهرًا إلى 12 ليل</strong>
+              <small id="workingHoursDesc">اختار الوقت المناسب قبل الضغط على الحجز.</small>
+            </div>
+
+            <div class="legend">
+              <span class="legend-item available">متاح</span>
+              <span class="legend-item booked">غير متاح</span>
+            </div>
+
+            <div class="slot-block">
+              <div class="slot-title">
+                <h4>المواعيد المتاحة</h4>
+                <span id="availableCount">0</span>
+              </div>
+              <div id="availableSlots" class="pill-list"></div>
+            </div>
+
+            <div class="slot-block">
+              <div class="slot-title">
+                <h4>المواعيد غير المتاحة</h4>
+                <span id="bookedCount">0</span>
+              </div>
+              <div id="bookedSlots" class="pill-list"></div>
+            </div>
+          </aside>
+
+          <form class="booking-form glass-card" id="bookingForm">
+            <div class="form-head">
+              <h3>احجز على واتساب</h3>
+              <p>املأ البيانات المطلوبة، واختار الوقت، وسيتم تجهيز رسالة واتساب جاهزة.</p>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="customerName">الاسم *</label>
+                <input type="text" id="customerName" placeholder="اكتب اسمك" required />
+              </div>
+
+              <div class="field">
+                <label for="customerPhone">رقمك لو حاب *</label>
+                <input type="tel" id="customerPhone" placeholder="01xxxxxxxxx" required />
+              </div>
+
+              <div class="field">
+                <label for="carBrand">ماركة السيارة *</label>
+                <select id="carBrand" required>
+                  <option value="">اختار الماركة</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="carModel">موديل السيارة *</label>
+                <select id="carModel" required disabled>
+                  <option value="">اختار الموديل</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="serviceType">نوع الغسيل *</label>
+                <select id="serviceType" required>
+                  <option value="">اختار الخدمة</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="bookingDate">اليوم *</label>
+                <input type="date" id="bookingDate" required />
+              </div>
+
+              <div class="time-picker">
+                <div class="time-picker-head">
+                  <label>الساعة *</label>
+                  <span id="selectedTimeDisplay">لم يتم اختيار وقت</span>
+                </div>
+                <div id="timeGrid" class="time-grid"></div>
+                <input type="hidden" id="bookingTime" />
+              </div>
+
+              <div class="field full">
+                <label for="notes">ملاحظات</label>
+                <textarea id="notes" rows="5" placeholder="أي تفاصيل إضافية تحب تضيفها هنا"></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-wide">
+              احجز وابعت على واتساب
+            </button>
+
+            <p class="hint">* الحجز هيتم على نفس رقم الواتساب اللي حاطه في لوحة الأدمن.</p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head right">
+          <span class="eyebrow">التواصل</span>
+          <h2>طرق التواصل والحجز</h2>
+          <p>غيّر رقم الواتساب والعنوان ومواعيد العمل من لوحة الأدمن.</p>
+        </div>
+
+        <div class="contact-grid">
+          <article class="contact-card glass-card">
+            <h3>واتساب الحجز</h3>
+            <p id="contactWhatsappNumber">+201093097014</p>
+            <a id="contactWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              افتح واتساب
+            </a>
+          </article>
+
+          <article class="contact-card glass-card">
+            <h3 id="contactWorkingHoursTitle">مواعيد العمل</h3>
+            <p id="contactWorkingHours">يوميًا من 12 ظهرًا إلى 12 ليل</p>
+          </article>
+
+          <article class="contact-card glass-card">
+            <h3 id="contactAddressTitle">العنوان</h3>
+            <p id="contactAddress">حط العنوان هنا أو اربطه بخريطة Google Maps</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p id="footerLeft">Made with booking flow + WhatsApp integration</p>
+      <p id="footerRight">Wash N Dash © 2026</p>
+    </div>
+  </footer>
+</body>
+</html>

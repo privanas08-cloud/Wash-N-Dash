@@ -1,0 +1,242 @@
+[
+  {
+    "brand": "Aion",
+    "models": ["Aion S", "Aion V", "Aion Y", "Aion LX", "Hyper GT", "Hyper SSR"]
+  },
+  {
+    "brand": "Arcfox",
+    "models": ["Alpha S", "Alpha T", "Alpha T5", "Kaola"]
+  },
+  {
+    "brand": "Aito",
+    "models": ["M5", "M7", "M9"]
+  },
+  {
+    "brand": "Avatr",
+    "models": ["06", "07", "11", "12"]
+  },
+  {
+    "brand": "Audi",
+    "models": ["A6 e-tron", "e-tron", "e-tron GT", "Q4 e-tron", "Q6 e-tron", "Q8 e-tron", "RS e-tron GT"]
+  },
+  {
+    "brand": "Baojun",
+    "models": ["Cloud", "E100", "E200", "E300", "KiWi EV", "Yep", "Yep Plus"]
+  },
+  {
+    "brand": "BMW",
+    "models": ["i3", "i4", "i5", "i7", "iX", "iX1", "iX2", "iX3", "iX5"]
+  },
+  {
+    "brand": "BYD",
+    "models": ["Atto 1", "Atto 2", "Atto 3", "Dolphin", "Dolphin Mini", "e2", "e3", "e6", "Han EV", "Qin Plus EV", "Seagull", "Seal", "Seal U", "Song Plus EV", "Song L", "Tang EV", "Yuan Plus", "Yuan Up"]
+  },
+  {
+    "brand": "Chevrolet",
+    "models": ["Blazer EV", "Bolt EV", "Bolt EUV", "Equinox EV", "Silverado EV", "Spark EV"]
+  },
+  {
+    "brand": "Citroën",
+    "models": ["Ami", "ë-C3", "ë-C4", "ë-C4 X", "ë-Berlingo", "ë-Jumpy", "ë-SpaceTourer"]
+  },
+  {
+    "brand": "Cupra",
+    "models": ["Born", "Tavascan", "Raval"]
+  },
+  {
+    "brand": "Denza",
+    "models": ["D9", "N7", "N8", "Z9", "Z9 GT"]
+  },
+  {
+    "brand": "Deepal",
+    "models": ["G318", "L07", "S05", "S07", "SL03"]
+  },
+  {
+    "brand": "Exlantix",
+    "models": ["ES", "ET"]
+  },
+  {
+    "brand": "Faraday Future",
+    "models": ["FF 91"]
+  },
+  {
+    "brand": "Fiat",
+    "models": ["500e", "600e", "E-Ducato", "Grande Panda Electric"]
+  },
+  {
+    "brand": "Ford",
+    "models": ["E-Transit", "Explorer EV", "F-150 Lightning", "Mustang Mach-E"]
+  },
+  {
+    "brand": "HiPhi",
+    "models": ["X", "Y", "Z"]
+  },
+  {
+    "brand": "Honda",
+    "models": ["e", "e:Ny1", "N-Van e:", "Prologue"]
+  },
+  {
+    "brand": "Hyundai",
+    "models": ["Casper Electric", "Creta Electric", "Ioniq 5", "Ioniq 6", "Ioniq 9", "Inster", "Kona Electric", "Porter II Electric"]
+  },
+  {
+    "brand": "IM Motors",
+    "models": ["L6", "L7", "L8", "L9", "LS6", "LS7"]
+  },
+  {
+    "brand": "Jeep",
+    "models": ["Avenger Electric", "Recon", "Wagoneer S"]
+  },
+  {
+    "brand": "Jiyue",
+    "models": ["01"]
+  },
+  {
+    "brand": "JMEV",
+    "models": ["EV3", "Yi", "Yi 5"]
+  },
+  {
+    "brand": "Kia",
+    "models": ["EV3", "EV4", "EV5", "EV6", "EV9", "Niro EV", "Ray EV", "Soul EV"]
+  },
+  {
+    "brand": "Leapmotor",
+    "models": ["C01", "C10", "C11", "C16", "T03"]
+  },
+  {
+    "brand": "Lexus",
+    "models": ["RZ", "UX 300e"]
+  },
+  {
+    "brand": "Li Auto",
+    "models": ["L6", "L7", "L8", "L9", "Mega"]
+  },
+  {
+    "brand": "Lucid",
+    "models": ["Air", "Gravity"]
+  },
+  {
+    "brand": "Luxeed",
+    "models": ["R7", "S7"]
+  },
+  {
+    "brand": "Mazda",
+    "models": ["EZ-6", "EZ-60", "MX-30"]
+  },
+  {
+    "brand": "Mercedes-Benz",
+    "models": ["eCitan", "eSprinter", "EQA", "EQB", "EQC", "EQE", "EQS", "EQV", "G 580 with EQ Technology", "Maybach EQS"]
+  },
+  {
+    "brand": "MG",
+    "models": ["4 EV", "5 EV", "Cyberster", "ES5", "Marvel R", "ZS EV"]
+  },
+  {
+    "brand": "Mini",
+    "models": ["Aceman Electric", "Cooper SE", "Countryman Electric"]
+  },
+  {
+    "brand": "Neta",
+    "models": ["Aya", "GT", "S", "U", "V", "X"]
+  },
+  {
+    "brand": "NIO",
+    "models": ["EC6", "EC7", "EL6", "EL7", "ES6", "ES7", "ES8", "ET5", "ET5 Touring", "ET7", "ET9"]
+  },
+  {
+    "brand": "Nissan",
+    "models": ["Ariya", "e-NV200", "Leaf", "Sakura", "Townstar EV"]
+  },
+  {
+    "brand": "Opel",
+    "models": ["Astra Electric", "Corsa-e", "Combo-e", "Grandland Electric", "Mokka-e", "Movano-e", "Rocks-e", "Vivaro-e"]
+  },
+  {
+    "brand": "Ora",
+    "models": ["Ballet Cat", "Black Cat", "Funky Cat", "Good Cat", "Lightning Cat", "White Cat"]
+  },
+  {
+    "brand": "Peugeot",
+    "models": ["e-2008", "e-208", "e-3008", "e-308", "e-5008", "e-Partner", "e-Rifter", "e-Traveller"]
+  },
+  {
+    "brand": "Polestar",
+    "models": ["1", "2", "3", "4"]
+  },
+  {
+    "brand": "Porsche",
+    "models": ["Macan Electric", "Taycan", "Taycan Cross Turismo", "Taycan Sport Turismo"]
+  },
+  {
+    "brand": "Riddara",
+    "models": ["RD6"]
+  },
+  {
+    "brand": "Rivian",
+    "models": ["EDV", "R1S", "R1T", "R2"]
+  },
+  {
+    "brand": "Renault",
+    "models": ["4 E-Tech", "5 E-Tech", "Kangoo E-Tech", "Master E-Tech", "Megane E-Tech", "Scenic E-Tech", "Twingo Electric", "Zoe"]
+  },
+  {
+    "brand": "Seres",
+    "models": ["3", "5", "7", "9"]
+  },
+  {
+    "brand": "Skoda",
+    "models": ["Citigo-e iV", "Elroq", "Enyaq"]
+  },
+  {
+    "brand": "Smart",
+    "models": ["#1", "#3", "EQ ForFour", "EQ ForTwo"]
+  },
+  {
+    "brand": "Skywell",
+    "models": ["BE11", "ET5"]
+  },
+  {
+    "brand": "Tesla",
+    "models": ["Cybertruck", "Model 3", "Model S", "Model X", "Model Y", "Roadster", "Semi"]
+  },
+  {
+    "brand": "Toyota",
+    "models": ["bZ3", "bZ4X", "bZ5"]
+  },
+  {
+    "brand": "VinFast",
+    "models": ["VF 3", "VF 5", "VF 6", "VF 7", "VF 8", "VF 9"]
+  },
+  {
+    "brand": "Volkswagen",
+    "models": ["e-Golf", "e-Up!", "ID.3", "ID.4", "ID.5", "ID.6", "ID.7", "ID.Buzz", "ID. Buzz"]
+  },
+  {
+    "brand": "Volvo",
+    "models": ["C40 Recharge", "EC40", "EX30", "EX40", "EX90", "S60 Recharge", "XC40 Recharge"]
+  },
+  {
+    "brand": "Voyah",
+    "models": ["Courage", "Dream", "Free", "Passion", "Zhuiguang"]
+  },
+  {
+    "brand": "Wuling",
+    "models": ["Air EV", "Bingo", "Binguo", "Hongguang Mini EV"]
+  },
+  {
+    "brand": "Xiaomi",
+    "models": ["SU7", "SU7 Pro", "SU7 Max", "YU7"]
+  },
+  {
+    "brand": "Xpeng",
+    "models": ["G3", "G6", "G9", "P5", "P7", "P7i", "X9"]
+  },
+  {
+    "brand": "Zeekr",
+    "models": ["001", "007", "009", "X", "7X"]
+  },
+  {
+    "brand": "أخرى",
+    "models": ["أخرى - اكتب التفاصيل في الملاحظات"]
+  }
+]
